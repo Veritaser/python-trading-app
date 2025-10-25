@@ -1,0 +1,195 @@
+2025-10-24 10:33:46,353 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 10:34:53,406 - __main__ - INFO - 开始监控
+2025-10-24 10:36:47,002 - __main__ - INFO - 停止监控
+2025-10-24 10:37:47,245 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 10:40:46,053 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 10:41:52,029 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 10:43:46,184 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 10:44:31,497 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:44:31,500 - src.binance_client - ERROR - 连接测试失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:44:36,837 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:44:36,837 - src.binance_client - ERROR - 连接测试失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:45:01,269 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:45:01,271 - src.binance_client - ERROR - 连接测试失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:45:03,787 - src.config_manager - INFO - API配置已保存
+2025-10-24 10:45:04,959 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:45:04,959 - src.binance_client - ERROR - 连接测试失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ping
+2025-10-24 10:45:04,960 - __main__ - WARNING - API连接失败
+2025-10-24 10:45:09,674 - __main__ - INFO - 开始监控
+2025-10-24 10:45:10,034 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:10,034 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:10,034 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:25,395 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:25,395 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:25,396 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:40,761 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:40,762 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:40,762 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:56,123 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:56,123 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:45:56,123 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:11,483 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:11,484 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:11,485 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:26,856 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:26,856 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:26,856 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:42,218 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:42,218 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:42,218 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:57,580 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:57,580 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:46:57,580 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:12,941 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:12,943 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:12,944 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:28,319 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:28,319 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:28,319 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:43,693 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:43,693 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:43,694 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:59,062 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:59,062 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:47:59,064 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:14,426 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:14,432 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:14,433 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:29,792 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:29,793 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:29,793 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:45,154 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:45,156 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:48:45,158 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:00,526 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:00,527 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:00,527 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:15,889 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:15,889 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:15,892 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:31,253 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:31,254 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:31,255 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:46,618 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:46,619 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:49:46,620 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:01,982 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:01,985 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:01,986 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:17,365 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:17,366 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:17,368 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:32,729 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:32,729 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:32,729 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:48,093 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:48,094 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:50:48,096 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:03,463 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:03,465 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:03,466 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:18,924 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:18,925 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:18,936 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:34,305 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:34,305 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:34,310 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:49,693 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:49,695 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:51:49,702 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:05,112 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:05,112 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:05,112 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:20,473 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:20,475 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:20,475 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:35,834 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:35,834 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:35,835 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:51,194 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:51,194 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:52:51,194 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:06,552 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:06,552 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:06,554 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:11,904 - __main__ - INFO - 停止监控
+2025-10-24 10:53:13,606 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:13,606 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:13,608 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:14,554 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:14,554 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:14,554 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:15,102 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:15,103 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:15,103 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://testnet.binance.vision/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:17,993 - __main__ - INFO - 开始监控
+2025-10-24 10:53:46,876 - src.config_manager - INFO - API配置已保存
+2025-10-24 10:53:48,005 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ping
+2025-10-24 10:53:48,006 - src.binance_client - ERROR - 连接测试失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ping
+2025-10-24 10:53:48,006 - __main__ - WARNING - API连接失败
+2025-10-24 10:53:49,255 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:49,255 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:49,256 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:52,670 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:52,670 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:53:52,672 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:04,620 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:04,621 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:04,621 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:08,039 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:08,040 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:08,040 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:19,992 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:19,993 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:19,993 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:23,407 - src.binance_client - ERROR - API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:23,407 - src.binance_client - ERROR - 获取ETH价格失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:54:23,407 - __main__ - ERROR - 更新数据失败: API请求失败: 451 Client Error:  for url: https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT
+2025-10-24 10:57:35,102 - src.binance_client - INFO - API连接成功，使用: https://api.binance.com
+2025-10-24 10:57:35,104 - __main__ - INFO - API连接成功
+2025-10-24 10:57:35,104 - __main__ - ERROR - 初始化API客户端失败: 'TradingApp' object has no attribute 'data_source_label'
+2025-10-24 11:06:54,077 - src.binance_client - INFO - API连接成功，使用: https://api.binance.com
+2025-10-24 11:06:54,080 - __main__ - INFO - API连接成功
+2025-10-24 11:06:54,080 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 11:07:04,337 - src.config_manager - INFO - API配置已保存
+2025-10-24 11:07:04,911 - src.binance_client - INFO - API连接成功，使用: https://api.binance.com
+2025-10-24 11:07:04,911 - __main__ - INFO - API连接成功
+2025-10-24 11:07:08,858 - __main__ - INFO - 开始监控
+2025-10-24 11:11:10,489 - __main__ - INFO - 停止监控
+2025-10-24 11:17:39,598 - src.binance_client - WARNING - 请求失败 https://fapi.binance.com/api/v3/ping: 403 Client Error: Forbidden for url: https://fapi.binance.com/api/v3/ping
+2025-10-24 11:17:39,598 - src.binance_client - INFO - 切换到备用URL: https://api.binance.com
+2025-10-24 11:17:40,170 - src.binance_client - INFO - API连接成功，使用: https://api.binance.com
+2025-10-24 11:17:40,173 - __main__ - INFO - API连接成功
+2025-10-24 11:17:40,173 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 11:17:43,744 - __main__ - INFO - 开始监控
+2025-10-24 11:17:43,877 - src.binance_client - WARNING - 请求失败 https://api.binance.com/fapi/v1/ticker/24hr: 404 Client Error: Not Found for url: https://api.binance.com/fapi/v1/ticker/24hr?symbol=ETHUSDT
+2025-10-24 11:17:43,877 - src.binance_client - INFO - 切换到备用URL: https://api1.binance.com
+2025-10-24 11:17:44,515 - src.binance_client - WARNING - 请求失败 https://api1.binance.com/fapi/v1/ticker/24hr: 404 Client Error: Not Found for url: https://api1.binance.com/fapi/v1/ticker/24hr?symbol=ETHUSDT
+2025-10-24 11:17:44,515 - src.binance_client - INFO - 切换到备用URL: https://api2.binance.com
+2025-10-24 11:17:45,137 - src.binance_client - WARNING - 请求失败 https://api2.binance.com/fapi/v1/ticker/24hr: 404 Client Error: Not Found for url: https://api2.binance.com/fapi/v1/ticker/24hr?symbol=ETHUSDT
+2025-10-24 11:17:45,138 - src.binance_client - INFO - 切换到备用URL: https://fapi.binance.com
+2025-10-24 11:24:12,118 - __main__ - INFO - 停止监控
+2025-10-24 11:28:31,369 - src.binance_client - INFO - API连接成功，使用: https://fapi.binance.com
+2025-10-24 11:28:31,371 - __main__ - INFO - API连接成功
+2025-10-24 11:28:31,371 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 11:28:39,610 - __main__ - INFO - 开始监控
+2025-10-24 11:28:44,739 - __main__ - INFO - 启用实时模式
+2025-10-24 11:28:45,571 - __main__ - INFO - 禁用实时模式
+2025-10-24 11:28:50,495 - __main__ - INFO - 启用实时模式
+2025-10-24 11:28:54,284 - __main__ - INFO - 禁用实时模式
+2025-10-24 11:29:21,098 - __main__ - INFO - 启用实时模式
+2025-10-24 11:29:45,584 - __main__ - INFO - 停止监控
+2025-10-24 11:36:21,346 - src.binance_client - INFO - API连接成功，使用: https://fapi.binance.com
+2025-10-24 11:36:21,348 - __main__ - INFO - API连接成功
+2025-10-24 11:36:21,348 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 11:36:27,016 - __main__ - INFO - 开始监控
+2025-10-24 11:38:59,494 - __main__ - INFO - 停止监控
+2025-10-24 11:51:27,183 - src.binance_client - INFO - API连接成功，使用: https://fapi.binance.com
+2025-10-24 11:51:27,184 - __main__ - INFO - API连接成功
+2025-10-24 11:51:27,185 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 11:51:38,482 - __main__ - INFO - 开始监控
+2025-10-24 12:01:06,250 - src.binance_client - INFO - API连接成功，使用: https://fapi.binance.com
+2025-10-24 12:01:06,252 - __main__ - INFO - API连接成功
+2025-10-24 12:01:06,253 - __main__ - INFO - 应用程序初始化完成
+2025-10-24 12:01:11,447 - __main__ - INFO - 开始监控
+2025-10-24 12:02:21,921 - __main__ - INFO - 停止监控

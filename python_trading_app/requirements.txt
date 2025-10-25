@@ -1,0 +1,39 @@
+# Python量化交易应用核心依赖包
+
+# 网络请求
+requests>=2.31.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 加密和安全
+cryptography>=41.0.0
+
+# 日志
+loguru>=0.7.0
+
+# 币安API (可选，如果安装失败可以忽略)
+python-binance>=1.0.19
+
+# 图表和可视化 (可选)
+matplotlib>=3.7.0
+plotly>=5.15.0
+
+# 异步支持
+aiohttp>=3.8.0
+
+# 系统信息
+psutil>=5.9.0
+
+# 配置管理
+python-dotenv>=1.0.0
+
+# 时区处理
+pytz>=2023.3
+
+# WebSocket (可选)
+websocket-client>=1.6.0
+
+# 技术分析库 (可选，如果安装失败会使用内置实现)
+# TA-Lib>=0.4.25

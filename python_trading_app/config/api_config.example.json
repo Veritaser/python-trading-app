@@ -1,0 +1,6 @@
+{
+  "api_key": "YOUR_BINANCE_API_KEY_HERE",
+  "secret_key": "YOUR_BINANCE_SECRET_KEY_HERE",
+  "testnet": true,
+  "enabled": false
+}
